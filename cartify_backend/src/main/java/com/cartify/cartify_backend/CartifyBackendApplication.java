@@ -8,6 +8,7 @@ public class CartifyBackendApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(CartifyBackendApplication.class, args);
+		System.out.println("Program started");
 	}
 
 }
